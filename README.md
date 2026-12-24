@@ -10,6 +10,14 @@
 
 A one-page A4 resume for supply chain and logistics coordinators, dispatch and warehouse executives and freshers in India. A single column with a boxless Lanes and volumes table (lane, mode, volume, cost line, year) and a throughput line under each job for shipments, delivery rate and cost saved. Charcoal text with one dusty pink accent and condensed headings, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for supply chain and logistics coordinators, dispatch and warehouse executives and freshers in India.
+
+## Keywords
+
+Pallet resume template, Pallet resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
